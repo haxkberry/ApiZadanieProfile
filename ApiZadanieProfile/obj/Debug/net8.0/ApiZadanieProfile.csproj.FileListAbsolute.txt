@@ -137,3 +137,11 @@ C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\obj\Debug\net8.0\refin
 C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\obj\Debug\net8.0\ApiZadanieProfile.pdb
 C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\obj\Debug\net8.0\ApiZadanieProfile.genruntimeconfig.cache
 C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\obj\Debug\net8.0\ref\ApiZadanieProfile.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\obj\Debug\net8.0\ApiZadanieProfile.sourcelink.json
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\user\Desktop\ApiZadanieProfile\ApiZadanieProfile\bin\Debug\net8.0\Microsoft.Extensions.Options.dll

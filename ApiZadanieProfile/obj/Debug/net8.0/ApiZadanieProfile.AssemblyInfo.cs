@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiZadanieProfile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b58e7671f825fa97d6ac495ba4aa749aadacbf71")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiZadanieProfile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiZadanieProfile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
